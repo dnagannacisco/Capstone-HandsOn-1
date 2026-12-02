@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Build outputs
+dist/
+build/
+*.egg
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Parent directory files (don't include other projects)
+../.DS_Store
+../.terraform*
+../API_project/
+../Demos/
+../EmployeeAxios/
+../Employee_management/
+../backend_demo2/
+../calculator/
+../capstone_5thproject/
+../college_management/
+../djangoframework/
+../food-management-app/
+../food_components/
+../food_order/
+../logs/
+../my-app/
